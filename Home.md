@@ -2,6 +2,6 @@ A graphic interface which allows a user to customize and train ML and DL models,
 
 ## Projects
 * Frontend UI - Design and code a UI for customizing, training and testing models
-* Model Training - Integrate support for mode training parameters for CNN
+* Training - Integrate support for more training parameters for CNN
 * Data Handling - Add support for data preprocessing methods
 * Model Support - Add any other type of ML or DL models (Eg. SVM, RNN, Regression) 
